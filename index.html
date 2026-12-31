@@ -70,6 +70,3 @@ const card=$('card');
 card.onpointermove=e=>{const r=card.getBoundingClientRect();card.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*14}deg)`};
 card.onpointerleave=()=>card.style.transform='';
 </script></body></html>
-```[cite: 4]
-
-- *Verification:* `python app.py` chalayein, `[http://127.0.0.1:5000/download-apk](http://127.0.0.1:5000/download-apk)` open karein, aur check karein ke `HomeService.apk` baghair `404` ke download ho rahi hai.
